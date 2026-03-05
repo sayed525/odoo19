@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+    <data><record id="view_product_configurator_wizard_form" model="ir.ui.view">
+        <field name="name">crm.product.configurator.wizard.form</field>
+        <field name="model">crm.product.configurator.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Configure Product">
+                <sheet>
+                    <group>
+<!--                        <field name="product_category_id" required="True" options="{'no_create': True}"/>-->
+                        <field name="product_template_id" required="True" options="{'no_create': True}"/>
+<!--                               domain="[('type', '=', 'consu'), ('categ_id', '=', product_category_id)]"/>-->
+                        <field name="lead_id" invisible="1"/>
+                    </group>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_add_line" type="object" class="oe_stat_button" icon="fa-plus" string="Add Line"/>
+                    </div>
+                    <notebook>
+                        <page string="Attributes" name="attributes">
+                            <field name="line_ids">
+                                <list editable="bottom" create="0" delete="0">
+                                    <field name="wizard_id" column_invisible="1"/>
+                                    <field name="product_template_id" column_invisible="1"/>
+                                    <field name="attribute_id" required="True" options="{'no_create': True, 'no_open': True}"/>
+                                    <field name="attribute_value_id" options="{'no_create': True, 'no_open': True}" widget="selection_badge" domain="[('attribute_id', '=', attribute_id), ('pav_attribute_line_ids.product_tmpl_id', '=', product_template_id)]"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <footer>
+                    <button string="Confirm" name="action_confirm" type="object" class="btn-primary" data-hotkey="q"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel" data-hotkey="z"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_product_configurator_wizard" model="ir.actions.act_window">
+        <field name="name">Configure Product</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">crm.product.configurator.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="path">product_crm_configurator_wizard</field>
+        <field name="target">new</field>
+    </record>
+</data></odoo>

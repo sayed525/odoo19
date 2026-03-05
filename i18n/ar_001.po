@@ -1,0 +1,383 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* digits_crm_opportunity_product
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-07-14 12:58+0000\n"
+"PO-Revision-Date: 2025-07-14 22:13+0000\n"
+"Last-Translator: Digital Integrated Transformation Solutions (DigitsCode) <info@digitscode.com>\n"
+"Language-Team: Digital Integrated Transformation Solutions (DigitsCode)\n"
+"Language: ar_SA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: digits_crm_opportunity_product
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.view_product_configurator_wizard_form
+msgid "Add Line"
+msgstr "إضافة بند"
+
+#. module: digits_crm_opportunity_product
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.crm_lead_line_form_view
+msgid "Add a note"
+msgstr "أضف ملاحظة"
+
+#. module: digits_crm_opportunity_product
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.crm_lead_line_form_view
+msgid "Add a product"
+msgstr "إضافة منتج"
+
+#. module: digits_crm_opportunity_product
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.crm_lead_line_form_view
+msgid "Add a section"
+msgstr "أضف قسمًا"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__analytic_distribution
+msgid "Analytic Distribution"
+msgstr "التوزيع التحليلي"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model,name:digits_crm_opportunity_product.model_account_analytic_line
+msgid "Analytic Line"
+msgstr "البند التحليلي"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__analytic_line_ids
+msgid "Analytic Lines"
+msgstr "الخطوط التحليلية"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__analytic_precision
+msgid "Analytic Precision"
+msgstr "الدقة التحليلية"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard_line__attribute_id
+msgid "Attribute"
+msgstr "خاصية"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard__line_ids
+msgid "Attribute Lines"
+msgstr "بنود الخاصية"
+
+#. module: digits_crm_opportunity_product
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.view_product_configurator_wizard_form
+msgid "Attributes"
+msgstr "خصائص"
+
+#. module: digits_crm_opportunity_product
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.view_product_configurator_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__digits_product_uom_category_id
+msgid "Category"
+msgstr "فئة"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__company_id
+msgid "Company"
+msgstr "شركة"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.actions.act_window,name:digits_crm_opportunity_product.action_product_configurator_wizard
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.view_product_configurator_wizard_form
+msgid "Configure Product"
+msgstr "تكوين المنتج"
+
+#. module: digits_crm_opportunity_product
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.view_product_configurator_wizard_form
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,help:digits_crm_opportunity_product.field_crm_lead_line__digits_product_uom_category_id
+msgid ""
+"Conversion between Units of Measure can only occur if they belong to the "
+"same category. The conversion will be made based on the ratios."
+msgstr ""
+"لا يمكن أن يحدث التحويل بين وحدات القياس إلا إذا كانت تنتمي إلى نفس "
+"الفئة.سيتم التحويل بناءً على النسب."
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__create_uid
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard__create_uid
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard_line__create_uid
+msgid "Created by"
+msgstr "أُنشئ بواسطة"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__create_date
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard__create_date
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard_line__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_account_analytic_line__lead_line
+msgid "Crm Lead Item"
+msgstr "بند ترشيح CRM"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model,name:digits_crm_opportunity_product.model_crm_lead_line
+msgid "Crm Lead Line"
+msgstr "بند ترشيح CRM"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead__currency_id
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__currency_id
+msgid "Currency"
+msgstr "عملة"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead__currency_rate
+msgid "Currency Rate"
+msgstr "معدل العملة"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__lead_partner_id
+msgid "Customer"
+msgstr "عميل"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__name
+msgid "Description"
+msgstr "وصف"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__display_name
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard__display_name
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard_line__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__display_type
+msgid "Display Type"
+msgstr "نوع العرض"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__distribution_analytic_account_ids
+msgid "Distribution Analytic Account"
+msgstr "توزيع الحساب التحليلي"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead__fiscal_position_id
+msgid "Fiscal Position"
+msgstr "الوضع المالي"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,help:digits_crm_opportunity_product.field_crm_lead__fiscal_position_id
+msgid ""
+"Fiscal positions are used to adapt taxes and accounts for particular "
+"customers or sales orders/invoices.The default value comes from the "
+"customer."
+msgstr ""
+"تُستخدم المواقف المالية لتكييف الضرائب والحسابات لعملاء معينين أو "
+"أوامر/فواتير المبيعات. تأتي القيمة الافتراضية من العميل."
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__id
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard__id
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard_line__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__write_uid
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard__write_uid
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard_line__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__write_date
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard__write_date
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard_line__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard__lead_id
+msgid "Lead"
+msgstr "يقود"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead__lead_line
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard__lead_line
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_sale_order__lead_id
+msgid "Lead Line"
+msgstr "بند الترشيح"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__lead_id
+msgid "Lead Reference"
+msgstr "مرجع الترشيح"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model,name:digits_crm_opportunity_product.model_crm_lead
+msgid "Lead/Opportunity"
+msgstr "عميل مهتم/فرصة "
+
+#. module: digits_crm_opportunity_product
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.crm_lead_line_form_view
+msgid "Lines"
+msgstr "بنود"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,help:digits_crm_opportunity_product.field_crm_lead_line__lead_partner_id
+msgid ""
+"Linked partner (optional). Usually created when converting the lead. You can"
+" find a partner by its Name, TIN, Email or Internal Reference."
+msgstr ""
+"شريك مرتبط (اختياري).عادة ما يتم إنشاؤها عند تحويل الرصاص.يمكنك العثور على "
+"شريك باسمه أو القصدير أو البريد الإلكتروني أو المرجع الداخلي."
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields.selection,name:digits_crm_opportunity_product.selection__crm_lead_line__display_type__line_note
+msgid "Note"
+msgstr "ملحوظة"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_sale_order_line__lead_line_id
+msgid "Opportunity Line"
+msgstr "خط الفرص"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_sale_order__lead_line_count
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.view_order_form_crm_lead_cost_buttons
+msgid "Opportunity Lines"
+msgstr "خطوط الفرص"
+
+#. module: digits_crm_opportunity_product
+#. odoo-python
+#: code:addons/digits_crm_opportunity_product/models/crm_lead.py:0
+msgid "Please add a contact to the lead before creating a quotation."
+msgstr "الرجاء إضافة جهة اتصال إلى الرصاص قبل إنشاء اقتباس."
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__product_id
+msgid "Product"
+msgstr "منتج"
+
+#. module: digits_crm_opportunity_product
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.crm_lead_line_form_view
+msgid "Product Configurator"
+msgstr "تكوين المنتج"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model,name:digits_crm_opportunity_product.model_crm_product_configurator_wizard
+msgid "Product Configurator Wizard"
+msgstr "معالج تكوين المنتج"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model,name:digits_crm_opportunity_product.model_crm_product_configurator_wizard_line
+msgid "Product Configurator Wizard Line"
+msgstr "خط معالج تكوين المنتج"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__product_template_id
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard__product_template_id
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard_line__product_template_id
+msgid "Product Template"
+msgstr "قالب المنتج"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__product_uom_qty
+msgid "Quantity"
+msgstr "كمية"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead__sale_order
+msgid "Sale Order"
+msgstr "أمر البيع"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__sale_order_line_id
+msgid "Sale Order Line"
+msgstr "خط طلب البيع"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields.selection,name:digits_crm_opportunity_product.selection__crm_lead_line__display_type__line_section
+msgid "Section"
+msgstr "قسم"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead__sequence
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__sequence
+msgid "Sequence"
+msgstr "تسلسل"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__price_subtotal
+msgid "Subtotal"
+msgstr "الإجمالي الفرعي"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead__tax_totals
+msgid "Tax Totals"
+msgstr "مجاميع الضرائب"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead__amount_tax
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__tax_id
+msgid "Taxes"
+msgstr "الضرائب"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead__note
+msgid "Terms and conditions"
+msgstr "الشروط والأحكام"
+
+#. module: digits_crm_opportunity_product
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.crm_lead_line_form_view
+msgid "Terms and conditions..."
+msgstr "الشروط والأحكام ..."
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead__amount_total
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__price_total
+msgid "Total"
+msgstr "المجموع"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__price_tax
+msgid "Total Tax"
+msgstr "إجمالي الضريبة"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__price_unit
+msgid "Unit Price"
+msgstr "سعر الوحدة"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead_line__product_uom
+msgid "Unit of Measure"
+msgstr "وحدة القياس"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_lead__amount_untaxed
+msgid "Untaxed Amount"
+msgstr "المبلغ غير الخاضع للضريبة"
+
+#. module: digits_crm_opportunity_product
+#: model_terms:ir.ui.view,arch_db:digits_crm_opportunity_product.crm_lead_line_form_view
+msgid "Update"
+msgstr "تحديث"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard_line__attribute_value_id
+msgid "Value"
+msgstr "قيمة"
+
+#. module: digits_crm_opportunity_product
+#: model:ir.model.fields,field_description:digits_crm_opportunity_product.field_crm_product_configurator_wizard_line__wizard_id
+msgid "Wizard"
+msgstr "المعالج"

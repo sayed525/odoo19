@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="crm_lead_line_form_view" model="ir.ui.view">
+        <field name="name">crm.lead.line.form.view</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="crm.crm_lead_view_form"/>
+        <field name="arch" type="xml">
+
+            <!-- Lines Before Extra Information-->
+            <xpath expr="//page[@name='internal_notes']" position="before">
+                <page string="Lines" name="lead_lines">
+                    <button name="action_show_variants" type="object" string="Product Configurator"
+                            class="oe_highlight" icon="fa-cogs"/>
+                    <field name="lead_line" widget="section_and_note_one2many">
+                        <form>
+                            <field name="display_type" invisible="1"/>
+                            <field name="sequence" invisible="1"/>
+                            <group>
+                                <group invisible="display_type">
+                                    <field name="product_id" domain="[('sale_ok', '=', True)]"
+                                           context="{'partner_id': parent.partner_id, 'company_id': parent.company_id}"
+                                           required="not display_type"/>
+                                    <field name="name"/>
+                                    <field name="product_uom_qty"/>
+                                    <field name="price_unit"/>
+                                    <field name="tax_id" widget="many2many_tags"/>
+                                </group>
+                            </group>
+                        </form>
+                        <list string="Lines" editable="bottom">
+                            <control>
+                                <create name="add_product_control" string="Add a product"/>
+                                <create name="add_section_control" string="Add a section"
+                                        context="{'default_display_type': 'line_section'}"/>
+                                <create name="add_note_control" string="Add a note"
+                                        context="{'default_display_type': 'line_note'}"/>
+                            </control>
+
+                            <field name="sequence" widget="handle"/>
+                            <field name="display_type" column_invisible="true"/>
+
+                            <field name="product_id"
+                                   required="display_type == False"
+                                   domain="[('sale_ok', '=', True), '|', ('company_id', '=', False), ('company_id', '=', parent.company_id)]"
+                                   force_save="1" options="{'no_open': True}" widget="sol_product_many2one"
+                                   invisible="display_type != False"/>
+
+                            <field name="name" widget="section_and_note_text" optional="show"
+                                   readonly="display_type != False"/>
+
+                            <field name="product_uom_qty"
+                                   invisible="display_type != False"/>
+                            <field name="price_unit"
+                                   invisible="display_type != False"/>
+                            <field name="tax_id"
+                                   widget="many2many_tags"
+                                   options="{'no_create': True}"
+                                   domain="[('type_tax_use','=','sale'),('company_id','=',parent.company_id)]"
+                                   optional="show"
+                                   invisible="display_type != False"/>
+                            <field name="price_subtotal" widget="monetary"
+                                   invisible="display_type != False"/>
+                            <button name="action_configure_product" type="object" string="Update"
+                                    class="oe_highlight" icon="fa-cogs" invisible="not product_id" optional="hide"/>
+                        </list>
+                    </field>
+                    <group name="note_group" col="6" class="mt-2 mt-md-0">
+                        <group colspan="4">
+                            <field colspan="2" name="note" nolabel="1" placeholder="Terms and conditions..."/>
+                        </group>
+                        <group class="oe_subtotal_footer oe_right" colspan="2" name="lead_total">
+                            <field name="tax_totals" widget="account-tax-totals-field" nolabel="1" colspan="2"
+                                   readonly="1"/>
+                        </group>
+                        <div class="clearfix"/>
+                    </group>
+                </page>
+            </xpath>
+
+            <!--            <xpath expr="//page[@name='lead']" position="replace">-->
+            <!--                <page string="Internal Notes" name="internal_notes">-->
+            <!--                    <field name="description" placeholder="Add a description..." options="{'collaborative': true}"/>-->
+            <!--                </page>-->
+            <!--            </xpath>-->
+        </field>
+    </record>
+</odoo>
+
+
+

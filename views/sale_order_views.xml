@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Inherit Sale Order Form View: Add Smart Buttons for Lead Lines and Cost Lines -->
+        <record id="view_order_form_crm_lead_cost_buttons" model="ir.ui.view">
+            <field name="name">sale.order.form.crm.lead.cost.buttons</field>
+            <field name="model">sale.order</field>
+            <field name="inherit_id" ref="sale.view_order_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//button[@name='action_view_invoice']" position="before">
+                    <button name="action_view_lead_lines" type="object" class="oe_stat_button" icon="fa-sitemap"
+                            invisible="lead_line_count == 0">
+                        <field name="lead_line_count" widget="statinfo" string="Opportunity Lines"/>
+                    </button>
+                </xpath>
+            </field>
+        </record>
+
+    </data>
+</odoo>
